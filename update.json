@@ -1,6 +1,6 @@
 {
-  "versionCode": 25,
-  "versionName": "2.0.2",
-  "changelog": "1. 根治底部液态玻璃导航栏切页掉帧：切页保留 3D 冰箱 EGL 上下文与已访问页面，消除切页卡顿\n2. 底部玻璃胶囊改为零重组纯 GPU RenderThread 动画，并新增液态玻璃果冻拉伸动效\n3. 正式升级为 Release ART-AOT 全速编译包（无损覆盖安装），全 App 界面帧率提升 3~5 倍，真正跑满 120Hz",
-  "apkUrl": "https://github.com/HarvyLocus/xiaoxiangui-releases/releases/download/v2.0.2/XiaoXianGui_v2.0.2.apk"
+    "versionCode":  26,
+    "versionName":  "2.0.3",
+    "changelog":  "1. 全新 iOS 26 液态玻璃风格 App 图标（磨砂通透复古冰箱 + 鲜果微光）\n2. App 正式更名为「囤鲜」，桌面名称、默认冰箱名与系统通知同步焕新",
+    "apkUrl":  "https://github.com/HarvyLocus/xiaoxiangui-releases/releases/download/v2.0.3/TunXian_v2.0.3.apk"
 }
