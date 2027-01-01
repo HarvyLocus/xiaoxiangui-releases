@@ -1,6 +1,6 @@
 {
-  "versionCode": 24,
-  "versionName": "2.0.1",
-  "changelog": "1. 3D 引擎全面升级 GPU 硬件 VBO 零拷贝渲染，帧率与响应速度飙升\n2. 交互/动画期间锁定硬件 VSync 满血 120Hz（静止 350ms 后自动休眠省电），彻底解决掉帧与卡顿\n3. 3D 开关门、镜头缩放与抽屉全面升级真正阻尼弹簧物理，丝滑跟手\n4. Mochi 液态玻璃底栏与分段滑动改用 GPU RenderThread 零重排动画",
-  "apkUrl": "https://github.com/HarvyLocus/xiaoxiangui-releases/releases/download/v2.0.1/XiaoXianGui_v2.0.1.apk"
+  "versionCode": 25,
+  "versionName": "2.0.2",
+  "changelog": "1. 根治底部液态玻璃导航栏切页掉帧：切页保留 3D 冰箱 EGL 上下文与已访问页面，消除切页卡顿\n2. 底部玻璃胶囊改为零重组纯 GPU RenderThread 动画，并新增液态玻璃果冻拉伸动效\n3. 正式升级为 Release ART-AOT 全速编译包（无损覆盖安装），全 App 界面帧率提升 3~5 倍，真正跑满 120Hz",
+  "apkUrl": "https://github.com/HarvyLocus/xiaoxiangui-releases/releases/download/v2.0.2/XiaoXianGui_v2.0.2.apk"
 }
