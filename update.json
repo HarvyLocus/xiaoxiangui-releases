@@ -1,0 +1,6 @@
+{
+  "versionCode": 22,
+  "versionName": "1.8.1",
+  "changelog": "1. 全新消费级全自动云端更新：彻底移除链接输入框，只留「检查更新」与「新版本自动推送」\n2. 内置永久固定云端节点（GitHub Releases + jsDelivr CDN 多线路加速），电脑关机也能随时推送升级\n3. 完整包含圆润复古 3D 冰箱、63 款写实食物与酱料、计数量快捷加减与菜谱缺料入清单",
+  "apkUrl": "https://github.com/HarvyLocus/xiaoxiangui-releases/releases/download/v1.8.1/XiaoXianGui_v1.8.1.apk"
+}
