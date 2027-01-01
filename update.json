@@ -1,6 +1,6 @@
 {
-  "versionCode": 23,
-  "versionName": "2.0.0",
-  "changelog": "1. 参考 Mochi Compose 美学全面重构全 App UI：G2 连续超椭圆圆角 + 悬浮液态玻璃胶囊底栏（带弹簧滑动玻璃胶囊与微触感）\n2. 全面升级 Mochi 分段滑动控制器、按压回弹按钮、弹簧开关、分组卡片与软填充搜索条\n3. 首页状态胶囊、3D 视口与悬浮回正按钮统一升级液态玻璃质感\n4. 优化云端更新多节点速度，打开 App 即可秒级检测推送",
-  "apkUrl": "https://github.com/HarvyLocus/xiaoxiangui-releases/releases/download/v2.0.0/XiaoXianGui_v2.0.0.apk"
+  "versionCode": 24,
+  "versionName": "2.0.1",
+  "changelog": "1. 3D 引擎全面升级 GPU 硬件 VBO 零拷贝渲染，帧率与响应速度飙升\n2. 交互/动画期间锁定硬件 VSync 满血 120Hz（静止 350ms 后自动休眠省电），彻底解决掉帧与卡顿\n3. 3D 开关门、镜头缩放与抽屉全面升级真正阻尼弹簧物理，丝滑跟手\n4. Mochi 液态玻璃底栏与分段滑动改用 GPU RenderThread 零重排动画",
+  "apkUrl": "https://github.com/HarvyLocus/xiaoxiangui-releases/releases/download/v2.0.1/XiaoXianGui_v2.0.1.apk"
 }
