@@ -1,6 +1,6 @@
 {
-  "versionCode": 22,
-  "versionName": "1.8.1",
-  "changelog": "1. 全新消费级全自动云端更新：彻底移除链接输入框，只留「检查更新」与「新版本自动推送」\n2. 内置永久固定云端节点（GitHub Releases + jsDelivr CDN 多线路加速），电脑关机也能随时推送升级\n3. 完整包含圆润复古 3D 冰箱、63 款写实食物与酱料、计数量快捷加减与菜谱缺料入清单",
-  "apkUrl": "https://github.com/HarvyLocus/xiaoxiangui-releases/releases/download/v1.8.1/XiaoXianGui_v1.8.1.apk"
+  "versionCode": 23,
+  "versionName": "2.0.0",
+  "changelog": "1. 参考 Mochi Compose 美学全面重构全 App UI：G2 连续超椭圆圆角 + 悬浮液态玻璃胶囊底栏（带弹簧滑动玻璃胶囊与微触感）\n2. 全面升级 Mochi 分段滑动控制器、按压回弹按钮、弹簧开关、分组卡片与软填充搜索条\n3. 首页状态胶囊、3D 视口与悬浮回正按钮统一升级液态玻璃质感\n4. 优化云端更新多节点速度，打开 App 即可秒级检测推送",
+  "apkUrl": "https://github.com/HarvyLocus/xiaoxiangui-releases/releases/download/v2.0.0/XiaoXianGui_v2.0.0.apk"
 }
